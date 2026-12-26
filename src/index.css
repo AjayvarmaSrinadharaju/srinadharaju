@@ -5,3 +5,17 @@
 .dis-none{
   display: none !important;
 }
+.logo-img{
+  width:200px;
+  height: auto;
+}
+
+.search-down{
+      position: absolute;
+      width: 100%;
+      background-color: #ffffff;
+      z-index: 1000;
+      border: 1px solid #dfd9d9;
+      top: 37px;
+      padding:10px;
+}

@@ -1,15 +1,31 @@
 
 import './App.css';
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 
+import { Routes, Route } from 'react-router-dom';
+
+import Navbar from './shared/header';
+import Login from './shared/login';
+import CreateAccount from './shared/createAccount';
 import Home from './home';
-
+import Price from './price';
+import Section from './section';
+import Contactus from './contactus';
 
 function App() {
   return (
     <div className="App">
-          <Home/>
+
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/admin" element={<CreateAccount />} />
+        <Route path="/price" element={<Price />} />
+        <Route path="/section" element={<Section />} />
+        <Route path="/contactUs" element={<Contactus />} />
+      </Routes>
+
     </div>
   );
 }

@@ -3,7 +3,7 @@ import React from 'react'
 function Contactus() {
   return (
     <div>
-      <button className='bg-secondary m-2'>Create Account</button>
+      <h1> this is contact us section</h1>
     </div>
   )
 }
